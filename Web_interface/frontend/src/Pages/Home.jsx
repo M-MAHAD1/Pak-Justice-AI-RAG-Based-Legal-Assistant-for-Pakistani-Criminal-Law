@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 
 // NEW: transparent crystal Lady Justice hero image
-import justiceHero from "../assets/justice-hero.png";
+import justiceHero from "../assets/justice-hero1.png";
 
 const documentImg = "/doc.jpg";
 const citizenImg = "/cit.jpg";
