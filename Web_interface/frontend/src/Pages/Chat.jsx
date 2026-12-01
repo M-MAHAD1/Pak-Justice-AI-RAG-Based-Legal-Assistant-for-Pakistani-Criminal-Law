@@ -91,10 +91,7 @@ export default function Chat() {
     return subscribeAuth(() => setAuthTick((t) => t + 1));
   }, []);
 
-  const isAuthed = useMemo(
-    () => getIsAuthed() && Boolean(getAuthToken()),
-    [authTick]
-  );
+  const isAuthed = true;
 
   const activeThread = useMemo(() => 
     threads.find((t) => t.id === activeId) || threads[0], 
